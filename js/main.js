@@ -1,5 +1,5 @@
 /* =========================================================
-   Portfolio Alessio Amstutz – JavaScript
+   Portfolio Alessio Amstutz - JavaScript
    1 Mobiles Menü · 2 Projekte aus der Datenbank · 3 "Mehr Projekte"
    4 Kontaktformular · 5 Aktiver Menüpunkt · 6 Jahr
    ========================================================= */
@@ -63,7 +63,7 @@ async function loadProjects() {
 		const { projects } = await response.json();
 		projects.forEach((p) => { if (!p.description) { const k = Object.keys(PROJECT_TEXTS).find((key) => p.title.includes(key)); if (k) p.description = PROJECT_TEXTS[k]; } });
 
-		grid.replaceChildren(); // "Projekte werden geladen …" entfernen
+		grid.replaceChildren(); // "Projekte werden geladen..." entfernen
 
 		if (!projects.length) {
 			grid.append(statusMessage('Noch keine Projekte vorhanden.'));
@@ -203,7 +203,7 @@ function initMoreButton() {
 /* ---------- 4 Kontaktformular ----------
    Schickt die Eingaben mit fetch() an api/contact.php.
    Das PHP-Skript prüft sie nochmals und speichert die Nachricht in der Datenbank.
-   Die Seite meldet zurück: sendet … / gesendet / Fehler bei einzelnen Feldern. */
+   Die Seite meldet zurück: sendet... / gesendet / Fehler bei einzelnen Feldern. */
 function initContactForm() {
 	const form = document.querySelector('#contact-form');
 	const submit = document.querySelector('#form-submit');
@@ -224,7 +224,7 @@ function initContactForm() {
 	form.addEventListener('submit', async (event) => {
 		event.preventDefault();
 		clearErrors();
-		setStatus('Wird gesendet …');
+		setStatus('Wird gesendet...');
 		submit.disabled = true;
 
 		try {

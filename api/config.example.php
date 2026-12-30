@@ -1,6 +1,6 @@
 <?php
 /**
- * Zugangsdaten zur Datenbank – hier anpassen.
+ * Zugangsdaten zur Datenbank - hier anpassen.
  *
  * XAMPP (Standard):  Benutzer "root", Passwort leer, Port 3306
  * MAMP  (Standard):  Benutzer "root", Passwort "root", Port 8889
