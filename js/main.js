@@ -1,10 +1,10 @@
 /* =========================================================
    Portfolio Alessio Amstutz – JavaScript
-   1 Mobiles Menü · 2 Projekte aus der Datenbank · 3 «Mehr Projekte»
+   1 Mobiles Menü · 2 Projekte aus der Datenbank · 3 "Mehr Projekte"
    4 Kontaktformular · 5 Aktiver Menüpunkt · 6 Jahr
    ========================================================= */
 
-const VISIBLE_COUNT = 3; // so viele Projekte sind sofort sichtbar, der Rest hinter «Mehr Projekte»
+const VISIBLE_COUNT = 3; // so viele Projekte sind sofort sichtbar, der Rest hinter "Mehr Projekte"
 
 document.addEventListener('DOMContentLoaded', () => {
 	initMenu();
@@ -47,8 +47,8 @@ function initMenu() {
 const PROJECT_TEXTS = {
  "SRF Virus": "Nach einem Praktikum und mehreren befristeten Verträgen bei SRF Virus arbeite ich dort heute fix, als Moderator und Produzent.",
  "SRF Kids": "Bei SRF Kids mache ich Radio für das jüngste Publikum von SRF, jeweils samstags und sonntags von 19 bis 20 Uhr auf SRF 1.",
- "Gras Ahlange": "«Gras ahlange» ist der Podcast von drei jungen Journalist:innen, die alle zwei Wochen den Wahnsinn im Internet einordnen. Wir sprechen über Trends, Memes, KI, Popkultur und alles, was plötzlich auf deinem Feed auftaucht, und versuchen herauszufinden, wieso. Für alle, die chronically online sind und mal wieder mit der Natur reconnecten müssen.\nEin Podcast von und mit Annick Senn, Noa Dibbasey und Alessio Amstutz. Produktion: Cheyenne Mackay.",
- "Leonie": "Ein Videoporträt über Leonie Köster, entstanden im Bachelorstudium im Modul «Konvergent produzieren». Wir haben sie einen typischen Tag lang mit der Kamera begleitet.",
+ "Gras Ahlange": "\"Gras ahlange\" ist der Podcast von drei jungen Journalist:innen, die alle zwei Wochen den Wahnsinn im Internet einordnen. Wir sprechen über Trends, Memes, KI, Popkultur und alles, was plötzlich auf deinem Feed auftaucht, und versuchen herauszufinden, wieso. Für alle, die chronically online sind und mal wieder mit der Natur reconnecten müssen.\nEin Podcast von und mit Annick Senn, Noa Dibbasey und Alessio Amstutz. Produktion: Cheyenne Mackay.",
+ "Leonie": "Ein Videoporträt über Leonie Köster, entstanden im Bachelorstudium im Modul \"Konvergent produzieren\". Wir haben sie einen typischen Tag lang mit der Kamera begleitet.",
  "Kim": "Für die Zürcher Rapperin Kim-G habe ich ein Musikvideo umgesetzt: von der ersten Idee über den Drehtag bis zum finalen Schnitt. Veröffentlicht wurde es auf dem YouTube-Kanal von Din16erTV, ergänzt durch einen Social-Media-Teaser."
 };
 
@@ -181,7 +181,7 @@ function initProjectDialog() {
 }
 
 
-/* ---------- 3 «Mehr Projekte» ----------
+/* ---------- 3 "Mehr Projekte" ----------
    Zeigt oder versteckt die zweite Projekt-Reihe (Attribut "hidden")
    und ändert Text und Symbol des Buttons als Rückmeldung. */
 function initMoreButton() {

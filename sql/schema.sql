@@ -1,6 +1,6 @@
 -- Datenbank-Schema für das Portfolio von Alessio Amstutz
 -- Import: in phpMyAdmin die Datenbank wählen (z. B. "portfolio") → Importieren → diese Datei.
--- Die Tabelle "projects" entspricht dem Modul «Projekt-Kachel» aus dem Modulbaukasten.
+-- Die Tabelle "projects" entspricht dem Modul "Projekt-Kachel" aus dem Modulbaukasten.
 
 SET NAMES utf8mb4; -- sorgt dafür, dass Umlaute und Sonderzeichen richtig gespeichert werden
 
@@ -15,7 +15,7 @@ CREATE TABLE projects (
 	color       ENUM('blue','pink','orange') NOT NULL DEFAULT 'blue', -- Akzentfarbe
 	image       VARCHAR(255) NULL,                                  -- Vorschaubild, z. B. img/amygdala.jpg
 	image_alt   VARCHAR(255) NULL,                                  -- Bildbeschreibung für Screenreader
-	link        VARCHAR(255) NULL,                                  -- Ziel des Buttons «Zum Projekt» im Fenster
+	link        VARCHAR(255) NULL,                                  -- Ziel des Buttons "Zum Projekt" im Fenster
 	sort_order  INT NOT NULL DEFAULT 0,                             -- kleinere Zahl = weiter vorne
 	is_visible  TINYINT(1) NOT NULL DEFAULT 1                       -- 0 = versteckt
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
